@@ -152,14 +152,3 @@ You should add:
 * Sales Trend Page
 * Top/Bottom Pizza Page
 
----
-
-If you want, I can also give you:
-
-* ✅ A more **professional GitHub-ready version**
-* ✅ A **resume project description (3–4 lines)**
-* ✅ A **LinkedIn project description**
-* ✅ A version with **icons and badges**
-* ✅ A complete project structure format**
-
-Tell me where you want to use it (GitHub / Resume / LinkedIn). 😊
